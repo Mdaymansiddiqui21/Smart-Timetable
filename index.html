@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Timetable</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Timetable</h1>
+        <p>Your classes, organized.</p>
+    </header>
+
+    <main>
+
+        <section class="dashboard">
+            <h2>My Schedule</h2>
+            <p id="today"></p>
+        </section>
+
+        <section class="add-section">
+
+            <h2>Add a Class</h2>
+
+            <form id="classForm">
+
+                <input
+                    type="text"
+                    id="subject"
+                    placeholder="Subject name"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="teacher"
+                    placeholder="Teacher name"
+                >
+
+                <select id="day" required>
+                    <option value="">Select day</option>
+                    <option>Monday</option>
+                    <option>Tuesday</option>
+                    <option>Wednesday</option>
+                    <option>Thursday</option>
+                    <option>Friday</option>
+                    <option>Saturday</option>
+                </select>
+
+                <input
+                    type="time"
+                    id="startTime"
+                    required
+                >
+
+                <input
+                    type="time"
+                    id="endTime"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="room"
+                    placeholder="Room number"
+                >
+
+                <button type="submit">
+                    Add Class
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="schedule-section">
+
+            <h2>Weekly Classes</h2>
+
+            <div id="schedule">
+                <p>No classes added yet.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
